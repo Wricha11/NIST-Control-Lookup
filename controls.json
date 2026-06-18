@@ -1,0 +1,116 @@
+{
+  "controls": [
+    {
+      "id": "AC-2",
+      "family": "Access Control",
+      "title": "Account Management",
+      "description": "Manage system accounts, group memberships, and account privileges. Define and document the types of accounts allowed and prohibited; assign account managers; require approvals for account creation; create, enable, modify, disable, and remove accounts in accordance with policy; and monitor the use of accounts.",
+      "related": ["AC-3", "AC-5", "AC-6", "IA-2", "IA-4", "IA-5"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "AC-7",
+      "family": "Access Control",
+      "title": "Unsuccessful Logon Attempts",
+      "description": "Enforce a limit of consecutive invalid logon attempts by a user during a defined time period; and automatically lock the account or node until released by an administrator, or delay next logon prompt, when the maximum number of unsuccessful attempts is exceeded.",
+      "related": ["AC-2", "AC-9", "AU-2", "AU-6", "IA-5"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "AU-2",
+      "family": "Audit and Accountability",
+      "title": "Event Logging",
+      "description": "Identify the types of events that the system is capable of logging in support of the audit function; coordinate the event logging function with other organizational entities requiring audit-related information; and review and update the event types selected for logging on an organization-defined frequency.",
+      "related": ["AC-6", "AC-7", "AU-3", "AU-6", "AU-12", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "AU-6",
+      "family": "Audit and Accountability",
+      "title": "Audit Record Review, Analysis, and Reporting",
+      "description": "Review and analyze system audit records for indications of inappropriate or unusual activity and the potential impact of the activity; report findings to designated personnel; and adjust the level of audit record review, analysis, and reporting within the system when there is a change in risk.",
+      "related": ["AC-2", "AC-6", "AC-17", "AU-7", "AU-16", "IR-4", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "CA-5",
+      "family": "Assessment, Authorization, and Monitoring",
+      "title": "Plan of Action and Milestones",
+      "description": "Develop a plan of action and milestones for the system to document the planned remediation actions to correct weaknesses or deficiencies noted during the assessment of controls and to reduce or eliminate known vulnerabilities; and update the existing plan of action and milestones on an organization-defined frequency based on findings from control assessments, independent audits or reviews, and continuous monitoring activities.",
+      "related": ["CA-2", "CA-7", "PM-4", "RA-7", "SI-2", "SI-12"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "CA-7",
+      "family": "Assessment, Authorization, and Monitoring",
+      "title": "Continuous Monitoring",
+      "description": "Develop a system-level continuous monitoring strategy and implement continuous monitoring that includes establishing organization-defined metrics to be monitored; establishing monitoring frequencies; ongoing control assessments; ongoing monitoring of metrics; correlation and analysis of security-related information; response actions to address results; and reporting the security status to designated personnel.",
+      "related": ["CA-2", "CA-5", "CA-6", "CM-3", "PM-4", "RA-5", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "CM-6",
+      "family": "Configuration Management",
+      "title": "Configuration Settings",
+      "description": "Establish and document configuration settings for components employed within the system that reflect the most restrictive mode consistent with operational requirements; implement the configuration settings; identify, document, and approve any deviations from established configuration settings; and monitor and control changes to the configuration settings.",
+      "related": ["AC-19", "CM-2", "CM-3", "CM-7", "CM-11", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "CM-7",
+      "family": "Configuration Management",
+      "title": "Least Functionality",
+      "description": "Configure the system to provide only organization-defined mission-essential capabilities; and prohibit or restrict the use of organization-defined functions, ports, protocols, software, and services.",
+      "related": ["AC-3", "AC-4", "CM-2", "CM-6", "RA-5", "SC-7", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "IA-2",
+      "family": "Identification and Authentication",
+      "title": "Identification and Authentication (Organizational Users)",
+      "description": "Uniquely identify and authenticate organizational users and associate that unique identification with processes acting on behalf of those users.",
+      "related": ["AC-2", "AC-3", "AC-14", "AC-17", "AC-18", "IA-4", "IA-5", "IA-8"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "IA-5",
+      "family": "Identification and Authentication",
+      "title": "Authenticator Management",
+      "description": "Manage system authenticators by verifying the identity of the individual receiving the authenticator; establishing initial authenticator content; ensuring authenticators have sufficient strength of mechanism; establishing and implementing procedures for initial distribution, lost or compromised authenticators, and revoking authenticators; and changing default authenticators prior to first use.",
+      "related": ["AC-3", "AC-6", "CM-6", "IA-2", "IA-4", "IA-7", "IA-8", "PE-2", "SC-12", "SC-13"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "RA-5",
+      "family": "Risk Assessment",
+      "title": "Vulnerability Monitoring and Scanning",
+      "description": "Monitor and scan for vulnerabilities in the system and hosted applications on an organization-defined frequency and when new vulnerabilities potentially affecting the system are identified and reported; employ vulnerability monitoring tools; analyze vulnerability scan reports; remediate legitimate vulnerabilities within organization-defined response times; and share information about vulnerabilities and security risks.",
+      "related": ["CA-2", "CA-7", "CM-4", "CM-6", "RA-2", "RA-3", "SI-2", "SI-4"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "SC-7",
+      "family": "System and Communications Protection",
+      "title": "Boundary Protection",
+      "description": "Monitor and control communications at the external managed interfaces to the system and at key internal managed interfaces within the system; implement subnetworks for publicly accessible system components that are physically or logically separated from internal networks; and connect to external networks or systems only through managed interfaces.",
+      "related": ["AC-4", "AC-17", "AC-18", "CA-3", "CM-7", "SC-5", "SC-8", "SC-26"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "SI-2",
+      "family": "System and Information Integrity",
+      "title": "Flaw Remediation",
+      "description": "Identify, report, and correct system flaws; test software and firmware updates related to flaw remediation for effectiveness and potential side effects before installation; install security-relevant software and firmware updates within an organization-defined time period of release; and incorporate flaw remediation into the configuration management process.",
+      "related": ["CA-5", "CM-3", "CM-4", "CM-5", "CM-6", "MA-2", "RA-5", "SI-3", "SI-11"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    },
+    {
+      "id": "SI-4",
+      "family": "System and Information Integrity",
+      "title": "System Monitoring",
+      "description": "Monitor the system to detect attacks and indicators of potential attacks; unauthorized local, network, and remote connections; identify unauthorized use of the system; invoke internal monitoring capabilities or deploy monitoring devices; analyze detected events and anomalies; adjust the level of system monitoring activity when there is a change in risk; and provide system monitoring information to designated personnel.",
+      "related": ["AC-2", "AC-3", "AC-4", "AU-2", "AU-6", "AU-7", "CA-7", "CM-3", "IR-4", "SC-7"],
+      "baselines": ["LOW", "MODERATE", "HIGH"]
+    }
+  ]
+}
