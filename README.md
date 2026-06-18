@@ -4,7 +4,10 @@ A command-line tool for searching NIST SP 800-53 Revision 5 security controls by
 
 ## Why this exists
 
-ISSOs and assessors reference 800-53 controls constantly — in System Security Plans (SSPs), Security Assessment Reports (SARs), POA&Ms, and continuous monitoring artifacts. A fast local lookup beats clicking through the NIST website on every reference, and building the tool reinforces fluency with the control families.
+ISSOs and assessors reference 800-53 controls constantly in System Security Plans (SSPs), Security Assessment Reports (SARs), POA&Ms, and continuous monitoring artifacts. A fast local lookup beats clicking through the NIST website on every reference/sifitng through comntrols in an excel, and building the tool reinforces fluency with the control families.
+
+##Note
+This tools development is in-progress
 
 ## Example
 
