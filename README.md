@@ -1,6 +1,5 @@
 # NIST 800-53 Rev 5 Control Lookup
-
-A command-line tool for searching NIST SP 800-53 Revision 5 security controls by ID, family, or keyword. Returns the control title, family, baseline impact levels, full description, and related controls.
+This is a command-line tool for searching NIST SP 800-53 Revision 5 security controls by ID, family, or keyword. It's made to return the control title, family, baseline impact levels, full description, and related controls.
 
 ## Why this exists
 
