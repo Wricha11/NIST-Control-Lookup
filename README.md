@@ -1,9 +1,9 @@
 # NIST 800-53 Rev 5 Control Lookup
 This is a command-line tool for searching NIST SP 800-53 Revision 5 security controls by ID, family, or keyword. It's made to return the control title, family, baseline impact levels, full description, and related controls.
 
-## Why this exists
+## Purpose
 
-ISSOs and assessors reference 800-53 controls constantly in System Security Plans (SSPs), Security Assessment Reports (SARs), POA&Ms, and continuous monitoring artifacts. A fast local lookup beats clicking through the NIST website on every reference/sifitng through comntrols in an excel, and building the tool reinforces fluency with the control families.
+ISSOs ISSMs and _assessors_ reference 800-53 controls constantly in System Security Plans (SSPs), Security Assessment Reports (SARs), POA&Ms, and continuous monitoring artifacts. A fast local lookup beats clicking through the NIST website on every reference/sifitng through controls in an excel, and building the tool reinforces fluency with the control families.
 
 ##Note
 This tools development is in-progress
